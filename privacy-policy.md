@@ -3,7 +3,7 @@
 **Developer:** PA Gaming Studio  
 **App/Game:** Fruit Match Mania  
 **Effective date:** 25 November 2026  
-**Contact:** [ADD YOUR SUPPORT EMAIL ADDRESS]
+**Contact:** GamingStudioPA@Gmail.com
 
 PA Gaming Studio ("we", "our", or "us") respects your privacy. This Privacy Policy explains what information is handled when you play **Fruit Match Mania**, how it is used, and what choices you may have.
 
