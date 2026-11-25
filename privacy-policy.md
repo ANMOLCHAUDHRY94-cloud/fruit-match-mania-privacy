@@ -115,7 +115,7 @@ We may update this Privacy Policy when the game, advertising integrations, legal
 For privacy questions or requests, contact:
 
 **PA Gaming Studio**  
-**Email:** [ADD YOUR SUPPORT EMAIL ADDRESS]
+**Email:** GamingStudioPA@Gmail.com
 
 ---
 
